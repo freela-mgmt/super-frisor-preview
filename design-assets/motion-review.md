@@ -10,6 +10,8 @@ Inspected final page/controller/system/token sources and built static compositio
 | Reduced-motion transforms | Browser reports fade and transform none | Removes movement/delays while retaining a short opacity cue |
 | Native FAQ toggle | Pointer and keyboard both open the native details | Immediate accessible state change, no unnecessary animated layout |
 
+Accessibility follow-up: the published audit flagged a wordmark aria-label overriding its visible wording. Removed that unnecessary label; visible text now supplies the name. This changes no motion recipe.
+
 Verdict: Approve. First-view marketing group is purpose-limited; contact press100/release160ms and arrow180ms/photo240ms remain within UI budgets. One-shot heading reveals500ms unobserve after entry; no repeated group keyframes, loops, scroll lock or parallax. Only transform/opacity animate, no scale(0), ease-in or transition-all. Fine-pointer hover gating and reduced motion included. No physical-device gesture review claimed; there are no gesture controls.
 
 The static artifact builds web/docs sequentially with one worker. Both images load; no horizontal overflow at390/768/1440. Native FAQs open by pointer and keyboard. Focus on blue verified white2px; reduced motion verified opacity-only. Publishing and Lighthouse are separate checks, recorded in private research.

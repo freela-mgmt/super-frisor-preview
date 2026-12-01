@@ -24,7 +24,7 @@
     },
     {
       "title": "Validation and publishing",
-      "text": "Build/export and direct browser checks; Lighthouse on new published home. No existing owned site for baseline. Tests,lint,coverage,Storybook off. Sequential web/docs build and one Next worker limit memory. Pages uses separate build/deploy jobs for artifact availability."
+      "text": "Build/export and direct browser checks; Lighthouse on new published home. No existing owned site for baseline. Tests,lint,coverage,Storybook off. Sequential web/docs build and one Next worker limit memory. Pages uses separate build/deploy jobs for artifact availability. Header home link uses its visible wordmark text as the accessible name; an unnecessary overriding aria-label was removed after the published audit."
     }
   ]
 }
