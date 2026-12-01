@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer base {
+  body { @apply m-0 bg-paper font-sans text-ink antialiased; }
+  ::selection { @apply bg-brand text-white; }
+  a, button, summary { @apply touch-manipulation; }
+  a:focus-visible, summary:focus-visible { @apply outline outline-2 outline-offset-4 outline-brand; }
+  .bg-brand a:focus-visible, footer a:focus-visible { @apply outline-white; }
+}
+@layer utilities {
+  .reveal { @apply transition-[transform,opacity] duration-500 ease-craft motion-reduce:transform-none motion-reduce:duration-160; }
+  .reveal-pending { @apply translate-y-3 opacity-0 motion-reduce:translate-y-0; }
+  .pointer-feedback:active:not(:focus-visible) { @apply scale-press duration-100 motion-reduce:scale-100; }
+  @media (hover:hover) and (pointer:fine) {
+    .image-hover:hover img { @apply scale-photo; }
+    .arrow-link:hover .arrow { @apply translate-x-1; }
+  }
+  @media (prefers-reduced-motion:reduce) {
+    .image-hover:hover img,.arrow-link:hover .arrow { @apply transform-none; }
+  }
+}

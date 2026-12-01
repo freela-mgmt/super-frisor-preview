@@ -1,0 +1,15 @@
+{
+  "basePath": "/super-frisor-preview",
+  "siteUrl": "https://freela-mgmt.github.io",
+  "infra": {
+    "config": {
+      "provider": "json"
+    },
+    "cms": {
+      "provider": "json",
+      "json": {
+        "locale": "nb-NO"
+      }
+    }
+  }
+}

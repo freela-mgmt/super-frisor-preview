@@ -1,0 +1,85 @@
+{
+  "assets": [
+    {
+      "id": "hero",
+      "source_ids": [
+        "barber-modern"
+      ],
+      "source_url": "https://unsplash.com/photos/barbers-cutting-hair-in-a-modern-salon-iOdWp__E6AA",
+      "local_path": "/home/bruno/Desktop/projects/site-studio/research/super-frisor/assets/hero-960.webp",
+      "status": "downloaded",
+      "media_type": "image/webp",
+      "description": "Illustrative licensed stock photograph. Not actual Super staff, work or premises.",
+      "suggested_use": "hero",
+      "rights_status": "known-permitted",
+      "rights_evidence": "Free Unsplash License stated on source page; license saved in sources/unsplash-license.json.",
+      "variants": [
+        {
+          "file": "apps/web/public/images/hero-480.webp",
+          "download_url": "https://images.unsplash.com/photo-1776850476481-2bccba2e35c7?fm=webp&fit=crop&w=480&q=72",
+          "width": 480,
+          "height": 270,
+          "bytes": 45978,
+          "sha256": "dcc4088c7bce1152ff23f82d38bb352ae5b2eb7658dd3a925926389ece1625ea"
+        },
+        {
+          "file": "apps/web/public/images/hero-960.webp",
+          "download_url": "https://images.unsplash.com/photo-1776850476481-2bccba2e35c7?fm=webp&fit=crop&w=960&q=72",
+          "width": 960,
+          "height": 540,
+          "bytes": 158222,
+          "sha256": "41311551a7ef726614b19cb1c6ae0ebb487d29934b34bc958bdb1071c2a32a34"
+        },
+        {
+          "file": "apps/web/public/images/hero-1440.webp",
+          "download_url": "https://images.unsplash.com/photo-1776850476481-2bccba2e35c7?fm=webp&fit=crop&w=1440&q=72",
+          "width": 1440,
+          "height": 810,
+          "bytes": 332768,
+          "sha256": "6de18a72ddb74caab08abb285f3f4e70de8831fe5d494dcd08290b5a5b5b9f09"
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "source_ids": [
+        "barber-cut"
+      ],
+      "source_url": "https://unsplash.com/photos/barber-cutting-hair-of-a-customer-in-a-busy-barbershop-QDV80LO1VUQ",
+      "local_path": "/home/bruno/Desktop/projects/site-studio/research/super-frisor/assets/detail-960.webp",
+      "status": "downloaded",
+      "media_type": "image/webp",
+      "description": "Illustrative licensed stock photograph. Not actual Super staff, work or premises.",
+      "suggested_use": "detail",
+      "rights_status": "known-permitted",
+      "rights_evidence": "Free Unsplash License stated on source page; license saved in sources/unsplash-license.json.",
+      "variants": [
+        {
+          "file": "apps/web/public/images/detail-480.webp",
+          "download_url": "https://images.unsplash.com/photo-1771489465791-00ee339a9c92?fm=webp&fit=crop&w=480&q=72",
+          "width": 480,
+          "height": 320,
+          "bytes": 28320,
+          "sha256": "bb3e4402e02bac1d847e7b031ce162d1c4a64454aa36adb67e68edb7757c3b38"
+        },
+        {
+          "file": "apps/web/public/images/detail-960.webp",
+          "download_url": "https://images.unsplash.com/photo-1771489465791-00ee339a9c92?fm=webp&fit=crop&w=960&q=72",
+          "width": 960,
+          "height": 640,
+          "bytes": 106056,
+          "sha256": "4cb76392604d0ba06b2a18b61cdcd6c0db10ae0d394cbe6b9bfe38d9bd4c9612"
+        },
+        {
+          "file": "apps/web/public/images/detail-1440.webp",
+          "download_url": "https://images.unsplash.com/photo-1771489465791-00ee339a9c92?fm=webp&fit=crop&w=1440&q=72",
+          "width": 1440,
+          "height": 961,
+          "bytes": 278470,
+          "sha256": "01494044d7ad720f1bb3e23913bb123515c1260758a7dabc81ed7ffef1714766"
+        }
+      ]
+    }
+  ],
+  "excluded": "Actual Google/Facebook media rights unknown; reference only. Early stock choices rejected for competing shop signage or unsuitable composition."
+}

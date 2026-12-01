@@ -1,0 +1,116 @@
+{
+  "name": "Super Frisør",
+  "wordmark": "SUPER",
+  "descriptor": "FRISØR · OSLO",
+  "preview": "Uavhengig designforslag · Ikke en offisiell nettside",
+  "skip": "Hopp til innhold",
+  "navigationLabel": "Hovedmeny",
+  "nav": [
+    {
+      "label": "Om klippen",
+      "href": "#tjenester"
+    },
+    {
+      "label": "Finn oss",
+      "href": "#besok"
+    },
+    {
+      "label": "Kontakt",
+      "href": "#kontakt"
+    }
+  ],
+  "phone": "46 22 02 82",
+  "phoneUrl": "tel:+4746220282",
+  "call": "Ring om en time",
+  "whatsapp": "https://wa.me/4746220282",
+  "whatsappLabel": "Skriv på WhatsApp",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Super%20Fris%C3%B8r&query_place_id=ChIJ3yAH73huQUYRaOfVVPXO3EQ",
+  "directions": "Finn veien hit",
+  "facebook": "https://www.facebook.com/p/Super-fris%C3%B8r-100063671014126/",
+  "facebookLabel": "Super på Facebook",
+  "heroEyebrow": "HÅRKLIPP I PARKVEIEN 6B, OSLO",
+  "heroLine1": "KLAR FOR",
+  "heroLine2": "EN KLIPP?",
+  "heroIntro": "En ny frisyre eller en liten oppfriskning. Fortell oss hva du ønsker, så avtaler vi en tid.",
+  "heroPrimary": "Avtal en klipp",
+  "photoLabel": "ILLUSTRASJONSFOTO",
+  "heroAlt": "Illustrasjonsfoto av frisører som klipper hår i en salong. Bildet viser ikke Super Frisør.",
+  "proofRating": "4,8",
+  "proofScale": "/ 5",
+  "proofCount": "183 Google-anmeldelser",
+  "proofDate": "Google Maps · 1. desember 2026",
+  "servicesEyebrow": "01 / KLIPPEN DIN",
+  "servicesTitle": "NY FORM.",
+  "servicesTitle2": "SAMME DEG.",
+  "servicesIntro": "Du bestemmer retningen. Ta gjerne med et bilde, eller fortell oss hvordan du vil ha håret.",
+  "services": [
+    {
+      "label": "Hårklipp",
+      "text": "En klipp etter dine ønsker. Vi tar praten om lengde og form før saksen settes i håret."
+    },
+    {
+      "label": "En oppfriskning",
+      "text": "Beholde stilen, men få orden på lengdene? Fortell oss hva som skal justeres."
+    }
+  ],
+  "serviceNote": "Spør oss om pris og ledig tid på telefon eller WhatsApp.",
+  "detailAlt": "Illustrasjonsfoto av en frisør som arbeider med en hårklipp. Ikke fra Super Frisør.",
+  "detailsCaption": "EN GOD KLIPP BEGYNNER MED EN PRAT.",
+  "visitEyebrow": "02 / KOM INNOM",
+  "visitTitle": "DU FINNER OSS",
+  "visitTitle2": "I PARKVEIEN.",
+  "street": "Parkveien",
+  "number": "6B",
+  "address": "Parkveien 6B",
+  "city": "0350 Oslo",
+  "entranceNote": "Se etter 6B når du kommer.",
+  "hoursTitle": "Åpningstider",
+  "hours": [
+    {
+      "day": "Mandag–fredag",
+      "hours": "10.00–20.00"
+    },
+    {
+      "day": "Lørdag",
+      "hours": "10.00–19.00"
+    },
+    {
+      "day": "Søndag",
+      "hours": "Stengt"
+    }
+  ],
+  "hoursNote": "Tider oppgitt på Google Maps. Ring gjerne før besøket ved helligdager eller endringer.",
+  "contactEyebrow": "03 / SNAKK MED OSS",
+  "contactTitle": "NESTE STOPP:",
+  "contactTitle2": "FRISØRSTOLEN.",
+  "contactIntro": "Lurer du på pris, klipp eller når det passer? Ring eller send en melding.",
+  "faqTitle": "Før besøket",
+  "faqs": [
+    {
+      "q": "Hva koster en klipp?",
+      "a": "Ta kontakt og fortell hva du ønsker, så avklarer vi prisen. Prisene er ikke publisert i dette designforslaget."
+    },
+    {
+      "q": "Hvordan avtaler jeg en time?",
+      "a": "Ring 46 22 02 82 eller send en melding på WhatsApp for å spørre om ledig tid."
+    },
+    {
+      "q": "Hvor ligger salongen?",
+      "a": "Du finner Super Frisør i Parkveien 6B, 0350 Oslo. Bruk veibeskrivelsen på Google Maps, og se etter inngangen merket 6B."
+    }
+  ],
+  "footerTag": "FRISØR I PARKVEIEN 6B · OSLO",
+  "credit": "Illustrasjonsfoto: Phillip Flores og Georgi Kalaydzhiev / Unsplash. Bildene viser ikke Super Frisør, deres ansatte eller arbeid.",
+  "license": "https://unsplash.com/license",
+  "previewNote": "Et selvstendig designforslag. Innhold, visuell identitet og åpningstider må godkjennes av virksomheten før en offisiell lansering.",
+  "metaTitle": "Super Frisør | Hårklipp i Parkveien 6B, Oslo",
+  "metaDescription": "Designforslag for Super Frisør i Parkveien 6B, Oslo. Se åpningstider, finn veien og spør om en klipp på telefon 46 22 02 82.",
+  "phoneE164": "+4746220282",
+  "postalCode": "0350",
+  "locality": "Oslo",
+  "country": "NO",
+  "schemaHours": [
+    "Mo-Fr 10:00-20:00",
+    "Sa 10:00-19:00"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Super Frisør — preview documentation",
+  "description": "A Norwegian T0 website proposal for a local hair salon in Oslo.",
+  "sections": [
+    {
+      "title": "Scope",
+      "text": "One static page with haircuts, contact enquiries by phone/validated WhatsApp, Google Maps directions, opening hours and a Facebook link. No booking engine, form, payment or backend. No Firebase. Independent noindex preview under freela-mgmt."
+    },
+    {
+      "title": "Facts and limits",
+      "text": "Maps snapshot December1,2026: Parkveien6B,4.8/183 reviews, weekday10–20,Saturday10–19,Sunday closed. Facebook corroborates address/phone; its feed is unavailable publicly. Official Instagram not confirmed. No invented prices, staff, guarantees or service catalog. Adjacent salon at6A is not this business."
+    },
+    {
+      "title": "Proposed identity and assets",
+      "text": "Cobalt, paper and ink; locally served Barlow Condensed700 under OFL. Licensed illustrative Unsplash photos by Phillip Flores and Georgi Kalaydzhiev are not actual staff/premises; labeled on-page. Actual social/Maps photos not republished without rights."
+    },
+    {
+      "title": "Architecture",
+      "text": "Build-time JSON CMS port → validated adapter → ContentFactory extends AbstractFactory(ConfigManager). CONFIG_PROVIDER=json|env; infra.config.provider=json; infra.cms.provider=json. Unknown providers fail. Web nb-NO,docs en-US; basePath/siteUrl configurable. Theme tokens and UI components in separate packages."
+    },
+    {
+      "title": "Motion",
+      "text": "Emil/ask-emil, opportunity sweep, animate/choreograph and review-animations. One first-view group, once-only section discovery, fine-pointer hover and press feedback. Contact, address, hours and rating remain static. Reduced motion removes transforms/delays; native FAQ/keyboard navigation immediate."
+    },
+    {
+      "title": "Validation and publishing",
+      "text": "Build/export and direct browser checks; Lighthouse on new published home. No existing owned site for baseline. Tests,lint,coverage,Storybook off. Sequential web/docs build and one Next worker limit memory. Pages uses separate build/deploy jobs for artifact availability."
+    }
+  ]
+}
